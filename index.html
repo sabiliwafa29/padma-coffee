@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Kopi Padma | Heritage & Brew</title>
+    <style>
+        /* IMPORT FONTS */
+        @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+        /* VARIABLES - COLOR PALETTE */
+        :root {
+            --bg-cream: #FDFBF7;
+            --text-dark: #2C241F;
+            --accent-brown: #5D4037;
+            --accent-green: #6B705C;
+            --gold: #C6A87C;
+        }
+
+        /* RESET & BASE */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+            font-family: 'Lato', sans-serif;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--accent-brown);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(44, 36, 31, 0.6), rgba(44, 36, 31, 0.6)), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80'); /* Ganti dengan foto asli Padma */
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: #fff;
+            letter-spacing: 2px;
+            font-style: italic;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .btn-primary {
+            padding: 12px 30px;
+            border: 1px solid #fff;
+            background: transparent;
+            color: #fff;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            transition: 0.3s;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--bg-cream);
+            color: var(--accent-brown);
+            border-color: var(--bg-cream);
+        }
+
+        /* CONTENT SECTIONS */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .about {
+            text-align: center;
+        }
+        
+        .about h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .about h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-green);
+            margin: 10px auto 0;
+        }
+
+        /* MENU GRID */
+        .menu-highlight {
+            background-color: #F3EFE6; /* Sedikit lebih gelap dari bg utama */
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .menu-item {
+            background: #fff;
+            padding: 30px;
+            border: 1px solid #E0D8C3;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .menu-item h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--accent-brown);
+            color: var(--bg-cream);
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer h4 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 10px;
+            color: var(--gold);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Toko Kopi Padma</h1>
+        <p>Menyeduh rasa, merawat cerita. Nikmati suasana heritage Surabaya dalam setiap tegukan.</p>
+        <a href="#menu" class="btn-primary">Lihat Menu</a>
+    </header>
+
+    <section class="container about">
+        <h2>A Timeless Space</h2>
+        <p>Terletak di jalan bersejarah Tunjungan dan sudut tenang Jemursari, kami menghadirkan ruang yang memadukan estetika masa lalu dengan kenyamanan masa kini. Dinding bata ekspos, jendela tinggi, dan aroma kopi yang khas menunggu kedatanganmu.</p>
+    </section>
+
+    <section class="menu-highlight" id="menu">
+        <div class="container">
+            <div class="about">
+                <h2>Padma Favorites</h2>
+                <p>Racikan otentik yang paling dicari.</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Es Kopi Irish</h3>
+                    <p>Signature coffee dengan sensasi aroma Irish cream yang lembut dan creamy.</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Singkong Bawang</h3>
+                    <p>Camilan gurih klasik, digoreng empuk dengan bumbu bawang asli.</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Es Kopi Susu</h3>
+                    <p>Campuran sederhana namun pas antara espresso pilihan dan susu segar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h4>Kunjungi Kami</h4>
+        <p>Jl. Tunjungan No.86-88 | Jl. Raya Jemursari No.167</p>
+        <br>
+        <small>&copy; 2024 Toko Kopi Padma. Surabaya.</small>
+    </footer>
+
+</body>
+</html>
